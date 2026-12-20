@@ -34,8 +34,8 @@ const jsonld = {
         {site.contacts.map((c) => (
           <div class="qa">
             <h3>{c.role}</h3>
-            <p style="margin-bottom:0">
-              {c.name} — <a href={`mailto:${c.email}`}>{c.email}</a>
+            <p style="margin-bottom:0;overflow-wrap:anywhere">
+              {c.name && `${c.name} — `}<a href={`mailto:${c.email}`}>{c.email}</a>
             </p>
           </div>
         ))}

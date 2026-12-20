@@ -15,7 +15,7 @@
   },
   "contacts": [
     { "role": "Principal Investigator", "name": "L. Stirling Churchman", "email": "churchman@genetics.med.harvard.edu" },
-    { "role": "Lab Manager", "name": "Maddie Flanagan", "email": "madison_flanagan@hms.harvard.edu" },
+    { "role": "Lab Manager", "email": "churchman_lab_manager@hms.harvard.edu" },
     { "role": "Administrative Assistant", "name": "Kimberly Potter", "email": "churchman_admin@hms.harvard.edu" }
   ],
   "links": {
